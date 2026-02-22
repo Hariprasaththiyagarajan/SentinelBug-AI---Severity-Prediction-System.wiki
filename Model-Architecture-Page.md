@@ -21,3 +21,19 @@ Metrics:
 
 ## Final Model
 Best performing model selected based on F1-score.
+
+## 🔄 System Workflow
+
+User Input  
+↓  
+Text Preprocessing  
+↓  
+TF-IDF Vectorization  
+↓  
+Machine Learning Model  
+↓  
+Severity Prediction  
+↓  
+Recommendation System  
+↓  
+Report Generation
